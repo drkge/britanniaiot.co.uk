@@ -689,6 +689,16 @@ th:first-child, td:first-child { width: 21%; }
 .footer-contact { margin-top: 1.35rem; font-size: .9rem; line-height: 1.85; }
 .footer-contact a { text-decoration: none; }
 
+.footer-sites {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: .75rem 2rem;
+  padding-block: 1.75rem; border-top: 1px solid rgba(255,255,255,.07);
+}
+.footer-sites h2 { margin: 0; }
+.footer-sites ul { display: flex; flex-wrap: wrap; gap: .6rem 2rem; }
+.footer-sites li { margin: 0; }
+.footer-sites b { color: #fff; font-weight: 600; }
+.footer-sites span { color: #6E8AA8; }
+
 .footer-legal {
   padding-top: 2rem; margin-top: 0;
   font-size: .82rem; line-height: 1.6; color: #6E8AA8;
@@ -703,6 +713,32 @@ th:first-child, td:first-child { width: 21%; }
 }
 .footer-bottom ul { display: flex; flex-wrap: wrap; gap: 1.25rem; }
 .footer-bottom li { margin: 0; }
+
+/* ---------------------------------------------------------------- promo -- */
+
+.section-tight { padding-block: clamp(1.5rem, 1rem + 2vw, 2.5rem) 0; }
+.promo-band {
+  display: grid; gap: 1rem 1.75rem; align-items: center;
+  grid-template-columns: auto 1fr auto;
+  padding: clamp(1.25rem, 1rem + 1.5vw, 2rem);
+  border-radius: 14px; background: var(--ink); color: #C9D8E8;
+  border-left: 6px solid #CE2540; text-decoration: none;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.promo-band:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(10,27,48,.25); }
+.promo-icon { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 12px; background: rgba(255,255,255,.08); color: #fff; }
+.promo-icon svg { width: 30px; height: 30px; }
+.promo-body { display: grid; gap: .35rem; }
+.promo-body .eyebrow { color: #FF8FA1; margin: 0; }
+.promo-title { font-size: clamp(1.2rem, 1rem + .9vw, 1.6rem); font-weight: 700; color: #fff; line-height: 1.2; }
+.promo-text { max-width: 70ch; }
+.promo-band .arrow-link { color: #fff; white-space: nowrap; }
+@media (max-width: 760px) { .promo-band { grid-template-columns: 1fr; } }
+.badge-new {
+  display: inline-block; vertical-align: middle; margin-left: .35em;
+  padding: .15em .55em; border-radius: 999px; font-size: .68rem; font-weight: 700;
+  letter-spacing: .08em; text-transform: uppercase; background: #CE2540; color: #fff;
+}
 
 /* -------------------------------------------------------------- utility -- */
 
