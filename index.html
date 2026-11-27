@@ -134,16 +134,56 @@ schema_json: |
     }
   }
 ---
-<section class="hero hero-center">
+<section class="hero hero-slides" data-hero aria-roledescription="carousel" aria-label="Our solutions">
   <div class="wrap">
-    <p class="hero-pill"><span class="dot"></span> Radar fill-level sensors &middot; NB-IoT &middot; UK deployment</p>
-    <h1>Collect the bins that are full. Skip the ones that aren't.</h1>
-    <p class="lede">Britannia IoT Solutions fits radar fill-level sensors to street bins, communal containers and bring sites across the UK, then rebuilds your waste collection rounds around what the data actually says. Public bodies already running this platform in Europe have cut collections by up to 71% and vehicle mileage by more than half.</p>
-    <div class="btn-row mt-2">
-      <a class="btn btn-primary btn-lg" href="/contact/">Talk to us</a>
-      <a class="btn btn-ghost btn-lg" href="/results/">See the measured results</a>
+    <div class="hero-tabs" role="tablist" aria-label="Choose a solution">
+      <button type="button" role="tab" id="hero-tab-sensors" aria-controls="hero-sensors" aria-selected="true" data-tab="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12v9"/><path d="M5 20h14"/><circle cx="12" cy="9" r="1.6"/><path d="M8.8 12.2a4.5 4.5 0 0 1 0-6.4"/><path d="M15.2 5.8a4.5 4.5 0 0 1 0 6.4"/></svg> Fill-level sensors</button>
+      <button type="button" role="tab" id="hero-tab-locks" aria-controls="hero-locks" aria-selected="false" tabindex="-1" data-tab="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10.5" width="16" height="10" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/><circle cx="12" cy="15.5" r="1.4"/></svg> Smart bin locks <span class="badge-new">New</span></button>
     </div>
+
+    <div class="hero-stage">
+      <div class="hero-slide is-active" id="hero-sensors" role="tabpanel" aria-labelledby="hero-tab-sensors" data-slide>
+        <div class="hero-copy">
+          <p class="hero-pill"><span class="dot"></span> Radar fill-level sensors &middot; NB-IoT &middot; UK deployment</p>
+          <h1>Collect the bins that are full. Skip the ones that aren't.</h1>
+          <p class="lede">Britannia IoT Solutions fits radar fill-level sensors to street bins, communal containers and bring sites across the UK, then rebuilds your collection rounds around what the data actually says. Public bodies running this platform in Europe have cut collections by up to 71% and mileage by more than half.</p>
+          <div class="btn-row mt-2">
+            <a class="btn btn-primary btn-lg" href="/solutions/fill-level-sensors/">See the sensors</a>
+            <a class="btn btn-ghost btn-lg" href="/results/">See the measured results</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <picture>
+            <source type="image/webp" srcset="/assets/img/platform/sensor-software-beach-480.webp 480w, /assets/img/platform/sensor-software-beach-768.webp 768w, /assets/img/platform/sensor-software-beach.webp 900w" sizes="(max-width: 900px) calc(100vw - 48px), 520px">
+            <img src="/assets/img/platform/sensor-software-beach.jpg" srcset="/assets/img/platform/sensor-software-beach-480.jpg 480w, /assets/img/platform/sensor-software-beach-768.jpg 768w, /assets/img/platform/sensor-software-beach.jpg 900w" sizes="(max-width: 900px) calc(100vw - 48px), 520px" alt="A radar fill-level sensor on the sand in front of a laptop and tablet showing the collection planning map and fill levels" width="900" height="675" fetchpriority="high" decoding="async">
+          </picture>
+          <figcaption>Radar fill-level sensor and planning software &middot; 8-year battery &middot; 10-minute fit</figcaption>
+        </figure>
+      </div>
+
+      <div class="hero-slide" id="hero-locks" role="tabpanel" aria-labelledby="hero-tab-locks" hidden data-slide>
+        <div class="hero-copy">
+          <p class="hero-pill"><span class="dot"></span> New &middot; LockWaste smart bin locks</p>
+          <h2 class="hero-title">Bins stay shut. Trucks still empty them.</h2>
+          <p class="lede">A smart lock fitted inside your existing 120&ndash;1100 litre bins. It opens by itself when the collection truck lifts the bin, and for owners by app, NFC card or fob. Cleaner recycling, no fly-tipped bins, and every opening logged.</p>
+          <div class="btn-row mt-2">
+            <a class="btn btn-primary btn-lg" href="/solutions/smart-bin-locks/">See the smart locks</a>
+            <a class="btn btn-ghost btn-lg" href="/contact/?topic=lockwaste">Get a quote</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <picture>
+            <source type="image/webp" srcset="/assets/img/lockwaste/lock-phone-bin-480.webp 480w, /assets/img/lockwaste/lock-phone-bin-768.webp 768w, /assets/img/lockwaste/lock-phone-bin.webp 900w" sizes="(max-width: 900px) calc(100vw - 48px), 520px">
+            <img src="/assets/img/lockwaste/lock-phone-bin.jpg" srcset="/assets/img/lockwaste/lock-phone-bin-480.jpg 480w, /assets/img/lockwaste/lock-phone-bin-768.jpg 768w, /assets/img/lockwaste/lock-phone-bin.jpg 900w" sizes="(max-width: 900px) calc(100vw - 48px), 520px" alt="A wheelie bin fitted with a LockWaste smart lock being opened from a phone" width="900" height="675" loading="lazy" decoding="async">
+          </picture>
+          <figcaption>Opens for the truck &middot; App, card or fob &middot; IP67</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="hero-progress" aria-hidden="true"><span data-progress></span></div>
   </div>
+
   <div class="wrap mt-3">
     <div class="stat-band">
       <div class="stat"><span class="stat-num">71%</span><span class="stat-label">fewer street-bin collections per week</span><span class="stat-src">Stralsund, Germany</span></div>
@@ -151,20 +191,6 @@ schema_json: |
       <div class="stat"><span class="stat-num">&lt;12</span><span class="stat-label">months to pay back the investment</span><span class="stat-src">Stralsund, Germany</span></div>
       <div class="stat"><span class="stat-num">8 yrs</span><span class="stat-label">sensor battery life at six readings a day</span><span class="stat-src">Manufacturer specification</span></div>
     </div>
-  </div>
-</section>
-
-<section class="section section-tight">
-  <div class="wrap">
-    <a class="promo-band" href="/solutions/smart-bin-locks/">
-      <span class="promo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10.5" width="16" height="10" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/><circle cx="12" cy="15.5" r="1.4"/></svg></span>
-      <span class="promo-body">
-        <span class="eyebrow">New &middot; LockWaste smart bin locks</span>
-        <span class="promo-title">Bins stay shut. Trucks still empty them.</span>
-        <span class="promo-text">A lock fitted inside your existing 120&ndash;1100 litre bins that opens by itself when the collection truck lifts the bin, and for owners by app, card or fob. Cleaner recycling, no bin dumping, every opening logged.</span>
-      </span>
-      <span class="arrow-link">See how it works</span>
-    </a>
   </div>
 </section>
 
@@ -352,3 +378,53 @@ schema_json: |
     </div>
   </div>
 </section>
+
+<script>
+  // Homepage hero: rotate between the solution slides every few seconds. The tabs switch
+  // slides directly; rotation pauses while hovered or focused and stays off for reduced motion.
+  (function () {
+    var hero = document.querySelector("[data-hero]");
+    if (!hero) return;
+    var tabs = [].slice.call(hero.querySelectorAll("[data-tab]"));
+    var slides = [].slice.call(hero.querySelectorAll("[data-slide]"));
+    var bar = hero.querySelector("[data-progress]");
+    var delay = 7000, current = 0, paused = false, timer = null;
+    var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    function show(i, focus) {
+      current = (i + slides.length) % slides.length;
+      slides.forEach(function (slide, n) {
+        var on = n === current;
+        slide.classList.toggle("is-active", on);
+        slide.hidden = !on;
+      });
+      tabs.forEach(function (tab, n) {
+        var on = n === current;
+        tab.setAttribute("aria-selected", on ? "true" : "false");
+        tab.tabIndex = on ? 0 : -1;
+        if (on && focus) tab.focus();
+      });
+      restart();
+    }
+    function restart() {
+      clearTimeout(timer);
+      if (bar) { bar.style.transition = "none"; bar.style.width = "0"; }
+      if (still || paused) return;
+      requestAnimationFrame(function () {
+        if (bar) { bar.style.transition = "width " + delay + "ms linear"; bar.style.width = "100%"; }
+      });
+      timer = setTimeout(function () { show(current + 1); }, delay);
+    }
+    tabs.forEach(function (tab, n) {
+      tab.addEventListener("click", function () { show(n); });
+      tab.addEventListener("keydown", function (e) {
+        if (e.key === "ArrowRight") show(current + 1, true);
+        if (e.key === "ArrowLeft") show(current - 1, true);
+      });
+    });
+    ["mouseenter", "focusin"].forEach(function (ev) { hero.addEventListener(ev, function () { paused = true; restart(); }); });
+    ["mouseleave", "focusout"].forEach(function (ev) { hero.addEventListener(ev, function () { paused = false; restart(); }); });
+    document.addEventListener("visibilitychange", function () { paused = document.hidden; restart(); });
+    restart();
+  })();
+</script>

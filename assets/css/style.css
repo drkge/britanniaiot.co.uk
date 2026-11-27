@@ -339,6 +339,44 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 3rem 0; }
   .hero-center .btn-row .btn { flex: 1 1 100%; }
 }
 
+/* Homepage hero: tabs above crossfading slides, each text beside a photo. */
+.hero-slides { padding-block: clamp(2.5rem, 1.5rem + 4vw, 4.5rem) clamp(2.5rem, 1.5rem + 4vw, 4rem); }
+.hero-tabs { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: clamp(1.75rem, 1rem + 2vw, 2.75rem); }
+.hero-tabs button {
+  display: inline-flex; align-items: center; gap: .5rem;
+  padding: .55rem 1rem; border-radius: 999px; cursor: pointer;
+  font: inherit; font-size: .9rem; font-weight: 600;
+  color: #B6CBE0; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14);
+  transition: background .2s, color .2s, border-color .2s;
+}
+.hero-tabs button svg { width: 18px; height: 18px; }
+.hero-tabs button:hover { color: #fff; border-color: rgba(255,255,255,.35); }
+.hero-tabs button[aria-selected="true"] { color: var(--ink); background: #fff; border-color: #fff; }
+.hero-stage { display: grid; }
+.hero-slide {
+  grid-area: 1 / 1; display: grid; gap: clamp(1.75rem, 1rem + 3vw, 3.5rem); align-items: center;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+  opacity: 0; transition: opacity .6s ease;
+}
+.hero-slide[hidden] { display: grid; visibility: hidden; }
+.hero-slide.is-active { opacity: 1; visibility: visible; }
+.hero-slide h1, .hero-slide .hero-title {
+  color: #fff; margin-top: 0; font-size: clamp(2.1rem, 1.4rem + 2.6vw, 3.4rem); line-height: 1.07;
+}
+.hero-media { margin: 0; }
+.hero-media img {
+  display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover;
+  border-radius: 16px; box-shadow: 0 24px 60px rgba(0,0,0,.35);
+}
+.hero-media figcaption { margin-top: .75rem; font-size: .82rem; color: #8FA9C4; }
+.hero-progress { height: 3px; margin-top: 1.75rem; border-radius: 3px; background: rgba(255,255,255,.1); overflow: hidden; }
+.hero-progress span { display: block; height: 100%; width: 0; background: #CE2540; }
+@media (max-width: 900px) {
+  .hero-slide { grid-template-columns: 1fr; }
+  .hero-media { order: -1; }
+}
+@media (prefers-reduced-motion: reduce) { .hero-slide { transition: none; } .hero-progress { display: none; } }
+
 .hero-pill {
   display: inline-flex; align-items: center; gap: .55em;
   padding: .42em .95em .42em .55em; border-radius: 100px;
