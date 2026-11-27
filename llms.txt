@@ -6,7 +6,7 @@
 
 - Company: Britannia IoT Solutions Ltd, United Kingdom
 - Contact: britanniaiot@outlook.com / 07949 228131
-- What we sell: bin fill-level sensors plus collection-planning software, as a managed subscription
+- What we sell: bin fill-level sensors plus collection-planning software, as a managed subscription; and LockWaste smart bin locks, supplied and installed in the UK
 - Who buys it: district and unitary councils, waste management contractors, universities and NHS trusts, national parks and coastal/tourism authorities
 - Measured results from live European deployments of the same platform: 71% fewer street-bin collections and 54% fewer kilometres (Stralsund, Germany); 20% fewer emptyings within two months against a 25% target (Fanø, Denmark); collection interval moved from twice weekly to fortnightly and staffing from 2.0 to 1.5 FTE (Vejle, Denmark); one collection vehicle removed from service (Langeland, Denmark)
 - Technology: radar fill-level measurement, mounted inside the container lid, battery life around eight years at six readings per day, up to 60 readings per day, NB-IoT connectivity, roughly ten minutes to install per sensor
@@ -25,6 +25,7 @@
 - [Solutions](https://britanniaiot.co.uk/solutions/): Radar bin fill-level sensors, NB-IoT connectivity, dynamic round planning, a driver app and waste analytics, as one managed UK subscription.
 - [Analytics, forecasting and reporting](https://britanniaiot.co.uk/solutions/analytics-reporting/): Fill history per container, demand heat maps, emptying forecasts, complaint evidence and CO2 reporting, with an open API and full data export.
 - [Waste level sensors and connectivity](https://britanniaiot.co.uk/solutions/fill-level-sensors/): Radar waste level sensors for street bins, semi-buried containers and bring sites. Eight-year battery, NB-IoT, ten-minute fit, no wiring or bin changes.
+- [LockWaste smart bin locks](https://britanniaiot.co.uk/solutions/smart-bin-locks/): A lock fitted inside existing 120 to 1100 litre bins that keeps the lid shut between collections and opens automatically when the refuse truck lifts the bin. Opened by app, NFC card, fob or beacon; IP67; 4 x AA batteries lasting 2+ years; 100,000+ openings; every opening logged.
 - [Dynamic round planning](https://britanniaiot.co.uk/solutions/route-optimisation/): Collection rounds rebuilt each morning from live bin fill data, pushed to the driver's tablet with fill levels, navigation and one-tap lift capture.
 
 ## Who we work with
@@ -52,4 +53,4 @@
 
 - All performance figures on this site come from named, published municipal deployments of the sensor and software platform Britannia IoT Solutions supplies in the UK. Those deployments are in Denmark and Germany. They are cited as evidence for the technology, not as Britannia IoT Solutions' own client list.
 - Britannia IoT Solutions serves the United Kingdom only.
-- Content last reviewed: 2026-09-05.
+- Content last reviewed: 2026-11-27.
