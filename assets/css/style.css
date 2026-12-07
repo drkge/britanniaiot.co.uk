@@ -364,6 +364,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 3rem 0; }
   color: #fff; margin-top: 0; font-size: clamp(2.1rem, 1.4rem + 2.6vw, 3.4rem); line-height: 1.07;
 }
 .hero-media { margin: 0; }
+.hero-media-link { display: block; }
 .hero-media img {
   display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover;
   border-radius: 16px; box-shadow: 0 24px 60px rgba(0,0,0,.35);
