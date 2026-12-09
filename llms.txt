@@ -26,6 +26,7 @@
 - [Analytics, forecasting and reporting](https://britanniaiot.co.uk/solutions/analytics-reporting/): Fill history per container, demand heat maps, emptying forecasts, complaint evidence and CO2 reporting, with an open API and full data export.
 - [Waste level sensors and connectivity](https://britanniaiot.co.uk/solutions/fill-level-sensors/): Radar waste level sensors for street bins, semi-buried containers and bring sites. Eight-year battery, NB-IoT, ten-minute fit, no wiring or bin changes.
 - [LockWaste smart bin locks](https://britanniaiot.co.uk/solutions/smart-bin-locks/): A lock fitted inside existing 120 to 1100 litre bins that keeps the lid shut between collections and opens automatically when the refuse truck lifts the bin. Opened by app, NFC card, fob or beacon; IP67; 4 x AA batteries lasting 2+ years; 100,000+ openings; every opening logged.
+- [The 1100 litre smart bin](https://britanniaiot.co.uk/solutions/smart-trade-waste-bin/): An example of what Britannia IoT fits to one bin: a LockWaste smart lock that opens automatically for the collection truck and a BrainyBins radar fill-level sensor for data-led collection planning, shown on an 1100 litre steel trade waste bin. Both fit existing bins from 120 to 1100 litres; quoted per project.
 - [Dynamic round planning](https://britanniaiot.co.uk/solutions/route-optimisation/): Collection rounds rebuilt each morning from live bin fill data, pushed to the driver's tablet with fill levels, navigation and one-tap lift capture.
 
 ## Who we work with

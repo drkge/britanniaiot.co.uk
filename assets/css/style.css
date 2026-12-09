@@ -352,6 +352,13 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 3rem 0; }
 .hero-tabs button svg { width: 18px; height: 18px; }
 .hero-tabs button:hover { color: #fff; border-color: rgba(255,255,255,.35); }
 .hero-tabs button[aria-selected="true"] { color: var(--ink); background: #fff; border-color: #fff; }
+/* On phones keep the tabs to one row that scrolls sideways, rather than stacking. */
+@media (max-width: 600px) {
+  .hero-tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: -24px; padding-inline: 24px; }
+  .hero-tabs::-webkit-scrollbar { display: none; }
+  .hero-tabs button { flex: none; font-size: .82rem; padding: .45rem .8rem; gap: .35rem; }
+  .hero-tabs button svg { display: none; }
+}
 .hero-stage { display: grid; }
 .hero-slide {
   grid-area: 1 / 1; display: grid; gap: clamp(1.75rem, 1rem + 3vw, 3.5rem); align-items: center;
