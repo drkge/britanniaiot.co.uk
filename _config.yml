@@ -38,7 +38,6 @@ plugins:
 exclude:
   - README.md
   - _tools
-  - REVIEW-BEFORE-LAUNCH.md
   - serve
   - Gemfile
   - Gemfile.lock

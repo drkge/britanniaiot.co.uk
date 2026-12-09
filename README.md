@@ -130,6 +130,5 @@ add a page, update `llms.txt` by hand — nothing generates that.
 
 ## Before sharing the site widely
 
-See [REVIEW-BEFORE-LAUNCH.md](REVIEW-BEFORE-LAUNCH.md) — outstanding items are the VAT
-number, an ICO registration number for the privacy notice, and a legal review of the
-privacy notice itself.
+Outstanding items are the VAT number, an ICO registration number for the privacy
+notice, and a legal review of the privacy notice itself.
