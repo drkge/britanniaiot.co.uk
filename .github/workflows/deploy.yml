@@ -1,0 +1,86 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Let a running deploy finish rather than cancelling it part-way.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      # GitHub's own Jekyll build, the same one Pages ran before this workflow,
+      # so the built site is identical (github-pages gem, plugins, metadata).
+      - name: Build site
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
+
+  # Tell Bing (and other IndexNow search engines) about pages changed by this
+  # push, straight after the deploy, rather than waiting for them to crawl.
+  # Only changed pages are sent: resubmitting unchanged ones counts against the
+  # site. A manual run (Actions → Run workflow) sends every page.
+  indexnow:
+    needs: deploy
+    runs-on: ubuntu-latest
+    env:
+      HOST: britanniaiot.co.uk
+      BEFORE: ${{ github.event.before }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Submit changed pages to IndexNow
+        run: |
+          key=$(sed -n 's/^indexnow_key: *"\(.*\)"/\1/p' _config.yml)
+          if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            files=$(git diff --name-only "$BEFORE" "$GITHUB_SHA")
+          else
+            files=$(git ls-files)
+          fi
+          urls=$(echo "$files" | grep -E '(^|/)index\.html$' | grep -vE '^(_|assets/)' \
+            | sed -E "s#index\.html\$##; s#^#https://$HOST/#" || true)
+          if [ -z "$urls" ]; then
+            echo "No pages changed, so nothing to submit."
+            exit 0
+          fi
+          sleep 60
+          echo "Submitting $(echo "$urls" | wc -l) URLs:"
+          echo "$urls"
+          jq -n --arg host "$HOST" --arg key "$key" --arg urls "$urls" \
+            '{host: $host, key: $key, keyLocation: "https://\($host)/\($key).txt", urlList: ($urls | split("\n") | map(select(length > 0)))}' \
+            | curl -sS -o /dev/null -w "IndexNow responded %{http_code}\n" --fail-with-body \
+                -H "Content-Type: application/json; charset=utf-8" \
+                --data-binary @- https://api.indexnow.org/indexnow
